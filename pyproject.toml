@@ -94,6 +94,10 @@ ignore = [
 ]
 
 [tool.ruff.lint.per-file-ignores]
+"scripts/*" = [
+  "INP001",
+  "T201",
+]
 "tests/*" = [
   "ANN",
   "S101",

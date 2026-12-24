@@ -21,6 +21,10 @@ jobs:
         run: ruff check .
       - name: Type check
         run: mypy src
+      - name: Check the manifest and the module agree
+        run: python scripts/read_version.py
+      - name: Check README links
+        run: python scripts/check_readme_links.py
       - name: Run tests
         run: python -m pytest --cov=turkov_modbus_library --cov-report=term-missing
       - name: Build wheel
