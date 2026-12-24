@@ -37,12 +37,12 @@ from turkov_modbus_library import TurkovVentilationDevice
 
 device = TurkovVentilationDevice(unit)
 
-await device.async_update_state()      # FC04, current installation state
+await device.async_update_state()  # FC04, current installation state
 state = device.state
 print(state.version, device.profile.key)
 print(state.d1, state.sht_humidity, state.m1, state.m2)
 
-await device.async_update_settings()   # FC03, installation settings
+await device.async_update_settings()  # FC03, installation settings
 settings = device.settings
 print(settings.temp_setpoint)
 
